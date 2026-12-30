@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de equipos tecnológicos, servidores, computadoras y componentes en Lima, Perú.">
+    <title>Productos | TECH COMPANY</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #e2eaf2;
+            transition: all .35s ease;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 5px 20px #1029440b;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px #10294420;
+            border-color: #168fe0;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #f4f7fb, #eaf2fa);
+        }
+
+        .product-info {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .product-info h3 {
+            color: #071629;
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            color: #64758a;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .product-info .btn {
+            margin-top: auto;
+            text-align: center;
+        }
+
+        .category-tag {
+            display: inline-block;
+            align-self: flex-start;
+            color: #168fe0;
+            background: #eaf5fc;
+            border-radius: 20px;
+            padding: 5px 12px;
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
+
+        .category-list {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 45px;
+        }
+
+        .category-list a {
+            text-decoration: none;
+            color: #102944;
+            background: white;
+            border: 1px solid #dce7f1;
+            padding: 12px 22px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: all .3s ease;
+            box-shadow: 0 3px 12px #10294408;
+        }
+
+        .category-list a:hover {
+            background: #168fe0;
+            color: white;
+            border-color: #168fe0;
+            transform: translateY(-3px);
+            box-shadow: 0 7px 18px #168fe035;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            TECH <span>COMPANY</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="productos.html" class="active">Productos</a>
+            <a href="proyectos.html">Proyectos</a>
+            <a href="cotizaciones.html">Cotizaciones</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <a href="cotizaciones.html" class="btn header-btn">
+            Cotizar ahora
+        </a>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Catálogo tecnológico</h1>
+            <p>
+                Encuentra los equipos y soluciones tecnológicas
+                que necesitas.
+            </p>
+        </section>
+
+        <section class="section">
+
+            <div class="section-title">
+                <h2>Nuestras categorías</h2>
+                <p>Explora nuestras líneas de productos tecnológicos.</p>
+            </div>
+
+            <div class="category-list">
+                <a href="#computadoras">Computadoras</a>
+                <a href="#servidores">Servidores</a>
+                <a href="#componentes">Componentes</a>
+                <a href="#redes">Redes</a>
+                <a href="#accesorios">Accesorios</a>
+            </div>
+
+            <!-- COMPUTADORAS -->
+            <div id="computadoras" class="section-title">
+                <h2>Computadoras y laptops</h2>
+                <p>Equipos para trabajo, estudio y empresas.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700"
+                         alt="Laptop tecnológica" loading="lazy">
+                    <div class="product-info">
+                        <span class="category-tag">Computadoras</span>
+                        <h3>Laptops</h3>
+                        <p>Equipos portátiles para productividad, trabajo y uso profesional.</p>
+                        <a href="cotizaciones.html?producto=Laptops" class="btn">
+                            Cotizar producto
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?w=700"
+                         alt="Computadora de escritorio" loading="lazy">
+                    <div class="product-info">
+                        <span class="category-tag">Computadoras</span>
+                        <h3>Computadoras de escritorio</h3>
+                        <p>Soluciones informáticas para oficinas y usuarios particulares.</p>
+                        <a href="cotizaciones.html?producto=Computadoras" class="btn">
+                            Cotizar producto
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- SERVIDORES -->
+            <div id="servidores" class="section-title" style="margin-top:65px;">
+                <h2>Servidores empresariales</h2>
+                <p>Infraestructura para entornos tecnológicos.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=700"
+                         alt="Infraestructura de servidores" loading="lazy">
+                    <div class="product-info">
+                        <span class="category-tag">Servidores</span>
+                        <h3>Servidores empresariales</h3>
+                        <p>Equipos para infraestructura, almacenamiento y servicios empresariales.</p>
+                        <a href="cotizaciones.html?producto=Servidores" class="btn">
+                            Cotizar producto
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?w=700"
+                         alt="Equipamiento de centro de datos" loading="lazy">
+                    <div class="product-info">
+                        <span class="category-tag">Infraestructura</span>
+                        <h3>Equipamiento de centros de datos</h3>
+                        <p>Equipamiento para proyectos de infraestructura tecnológica.</p>
+                        <a href="cotizaciones.html?producto=Centros de datos" class="btn">
+                            Cotizar producto
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- COMPONENTES -->
+            <div id="componentes" class="section-title" style="margin-top:65px;">
+                <h2>Componentes y almacenamiento</h2>
+                <p>Componentes para ampliar y mejorar equipos.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=700"
+                         alt="Dispositivo de almacenamiento" loading="lazy">
+                    <div class="product-info">
+                        <span class="category-tag">Almacenamiento</span>
+                        <h3>Discos y almacenamiento</h3>
+                        <p>Opciones de almacenamiento para diferentes necesidades.</p>
+                        <a href="cotizaciones.html?producto=Almacenamiento" class="btn">
+                            Cotizar producto
+                        </a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?w=700"
+                         alt="Componentes informáticos" loading="lazy">
+                    <div class="product-info">
+                        <span class="category-tag">Componentes</span>
+                        <h3>Componentes informáticos</h3>
+                        <p>Componentes y piezas para equipos tecnológicos.</p>
+                        <a href="cotizaciones.html?producto=Componentes" class="btn">
+                            Cotizar producto
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- REDES -->
+            <div id="redes" class="section-title" style="margin-top:65px;">
+                <h2>Redes y conectividad</h2>
+                <p>Equipamiento para conexiones y redes informáticas.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=700"
+                         alt="Equipamiento de redes" loading="lazy">
+                    <div class="product-info">
+                        <span class="category-tag">Redes</span>
+                        <h3>Equipos de red</h3>

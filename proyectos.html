@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyectos e implementación de servidores, virtualización, redes e infraestructura tecnológica en Lima, Perú.">
+    <title>Proyectos | TECH COMPANY</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #e2eaf2;
+            transition: .3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px #10294418;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .project-info {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .project-info h3 {
+            color: #071629;
+            margin: 12px 0;
+        }
+
+        .project-info p {
+            color: #64758a;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .project-info .btn {
+            margin-top: auto;
+            align-self: flex-start;
+        }
+
+        .project-tag {
+            display: inline-block;
+            align-self: flex-start;
+            background: #eaf5fc;
+            color: #168fe0;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .project-note {
+            background: #fff8e8;
+            border-left: 4px solid #e5a52b;
+            padding: 18px;
+            border-radius: 6px;
+            color: #72551e;
+            margin-bottom: 35px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            TECH <span>COMPANY</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="productos.html">Productos</a>
+            <a href="proyectos.html" class="active">Proyectos</a>
+            <a href="cotizaciones.html">Cotizaciones</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <a href="cotizaciones.html" class="btn header-btn">
+            Cotizar ahora
+        </a>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Nuestras soluciones y proyectos</h1>
+            <p>
+                Conoce las áreas de infraestructura y tecnología
+                en las que podemos trabajar.
+            </p>
+        </section>
+
+        <section class="section">
+
+            <div class="section-title">
+                <h2>Áreas de implementación</h2>
+                <p>
+                    Soluciones tecnológicas adaptadas
+                    a las necesidades de cada cliente.
+                </p>
+            </div>
+
+            <div class="project-note">
+                <strong>Presentación ilustrativa:</strong>
+                Las siguientes imágenes y descripciones muestran
+                ejemplos de soluciones que podemos desarrollar.
+                No representan proyectos ejecutados o clientes reales.
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900"
+                        alt="Centro de datos y servidores" loading="lazy">
+
+                    <div class="project-info">
+                        <span class="project-tag">Servidores</span>
+                        <h3>Implementación de servidores</h3>
+                        <p>
+                            Instalación, configuración y puesta
+                            en funcionamiento de servidores
+                            para entornos empresariales.
+                        </p>
+                        <a href="cotizaciones.html?servicio=Servidores" class="btn">
+                            Solicitar información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900"
+                        alt="Infraestructura tecnológica" loading="lazy">
+
+                    <div class="project-info">
+                        <span class="project-tag">Infraestructura</span>
+                        <h3>Infraestructura tecnológica</h3>
+                        <p>
+                            Diseño e implementación de soluciones
+                            tecnológicas para empresas y organizaciones.
+                        </p>
+                        <a href="cotizaciones.html?servicio=Infraestructura" class="btn">
+                            Solicitar información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900"
+                        alt="Componentes electrónicos" loading="lazy">
+
+                    <div class="project-info">
+                        <span class="project-tag">Virtualización</span>
+                        <h3>Entornos de virtualización</h3>
+                        <p>
+                            Implementación de entornos virtualizados
+                            para optimizar recursos y administrar
+                            servicios tecnológicos.
+                        </p>
+                        <a href="cotizaciones.html?servicio=Virtualizacion" class="btn">
+                            Solicitar información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=900"
+                        alt="Equipamiento de redes" loading="lazy">
+
+                    <div class="project-info">
+                        <span class="project-tag">Redes</span>
+                        <h3>Conectividad y redes</h3>
+                        <p>
+                            Soluciones de conectividad,
+                            organización y equipamiento
+                            de redes informáticas.
+                        </p>
+                        <a href="cotizaciones.html?servicio=Redes" class="btn">
+                            Solicitar información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=900"
+                        alt="Almacenamiento tecnológico" loading="lazy">
+
+                    <div class="project-info">
+                        <span class="project-tag">Almacenamiento</span>
+                        <h3>Soluciones de almacenamiento</h3>
+                        <p>
+                            Alternativas de almacenamiento
+                            y organización de información
+                            para diferentes entornos.
+                        </p>
+                        <a href="cotizaciones.html?servicio=Almacenamiento" class="btn">
+                            Solicitar información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900"
+                        alt="Soporte tecnológico" loading="lazy">
+
+                    <div class="project-info">
+                        <span class="project-tag">Soporte técnico</span>
+                        <h3>Mantenimiento tecnológico</h3>
+                        <p>
+                            Mantenimiento preventivo y correctivo
+                            de equipos e infraestructura tecnológica.
+                        </p>
+                        <a href="cotizaciones.html?servicio=Mantenimiento" class="btn">
+                            Solicitar información
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="section" style="background:#eaf2fa;text-align:center;">
+
+            <h2>¿Tienes un proyecto en mente?</h2>
+
+            <p style="margin:15px 0 25px;">
+                Cuéntanos tus necesidades y evaluaremos
+                una solución tecnológica adecuada.
+            </p>
+
+            <a href="cotizaciones.html" class="btn">
+                Solicitar cotización
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">TECH <span>COMPANY</span></div>
+        <p>Soluciones tecnológicas para empresas y personas.</p>
+        <p>Lima, Perú.</p>
+        <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="productos.html">Productos</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+        <p class="copyright">© 2026 TECH COMPANY. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a
+        href="#"
+        class="whatsapp-float"
+        id="whatsappFloat"
+        aria-label="Contactar por WhatsApp"
+        title="Contáctanos por WhatsApp"

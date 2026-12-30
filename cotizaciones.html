@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicita una cotización de servicios y equipos tecnológicos en Lima, Perú.">
+    <title>Cotizaciones | TECH COMPANY</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .quote-intro {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+            color: #64758a;
+        }
+
+        .quote-form {
+            max-width: 850px;
+            margin: 40px auto 0;
+            background: white;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 8px 30px #10294410;
+            border: 1px solid #e2eaf2;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group label {
+            color: #14283e;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: 2px solid #168fe0;
+            border-color: #168fe0;
+        }
+
+        .form-note {
+            background: #eaf5fc;
+            padding: 15px;
+            border-radius: 8px;
+            color: #285477;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .quote-form .btn {
+            width: 100%;
+            font-size: 16px;
+        }
+
+        @media(max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .quote-form {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            TECH <span>COMPANY</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="productos.html">Productos</a>
+            <a href="proyectos.html">Proyectos</a>
+            <a href="cotizaciones.html" class="active">Cotizaciones</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <a href="cotizaciones.html" class="btn header-btn">
+            Cotizar ahora
+        </a>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Solicita tu cotización</h1>
+            <p>
+                Cuéntanos qué necesitas y prepararemos
+                una propuesta según tu requerimiento.
+            </p>
+        </section>
+
+        <section class="section">
+
+            <div class="quote-intro">
+                <h2>Estamos listos para ayudarte</h2>
+                <p>
+                    Completa el siguiente formulario.
+                    Nuestro equipo podrá revisar tu solicitud
+                    y ponerse en contacto contigo.
+                </p>
+            </div>
+
+            <form class="quote-form" id="quoteForm">
+
+                <div class="form-note">
+                    <strong>Importante:</strong>
+                    Los campos marcados con * son obligatorios.
+                    Tus datos nos ayudarán a preparar una cotización.
+                </div>
+
+                <h3>1. Información del cliente</h3>
+
+                <div class="form-group">
+                    <label for="tipoCliente">Tipo de cliente *</label>
+                    <select id="tipoCliente" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="Empresa">Empresa</option>
+                        <option value="Cliente particular">Cliente particular</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre"
+                               placeholder="Escribe tu nombre"
+                               autocomplete="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="empresa">Nombre de empresa</label>
+                        <input type="text" id="empresa"
+                               placeholder="Nombre de tu empresa">
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico *</label>
+                        <input type="email" id="correo"
+                               placeholder="ejemplo@correo.com"
+                               autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Teléfono / WhatsApp *</label>
+                        <input type="tel" id="telefono"
+                               placeholder="+51 999 999 999"
+                               autocomplete="tel" required>
+                    </div>
+
+                </div>
+
+                <hr style="border:0;border-top:1px solid #e2eaf2;margin:25px 0;">
+
+                <h3>2. ¿Qué necesitas?</h3>
+
+                <div class="form-group">
+                    <label for="categoria">Tipo de requerimiento *</label>
+                    <select id="categoria" required>
+                        <option value="">Selecciona una categoría</option>
+
+                        <option value="Servidores">Servidores</option>
+                        <option value="Virtualización">Virtualización</option>
+                        <option value="Infraestructura tecnológica">Infraestructura tecnológica</option>
+                        <option value="Mantenimiento">Mantenimiento</option>
+                        <option value="Almacenamiento y redes">Almacenamiento y redes</option>
+                        <option value="Soporte técnico">Soporte técnico</option>
+
+                        <option value="Laptops">Laptops</option>
+                        <option value="Computadoras de escritorio">Computadoras de escritorio</option>
+                        <option value="Centros de datos">Centros de datos</option>
+                        <option value="Discos y almacenamiento">Discos y almacenamiento</option>
+                        <option value="Componentes informáticos">Componentes informáticos</option>
+                        <option value="Equipos de red">Equipos de red</option>
+                        <option value="Accesorios y periféricos">Accesorios y periféricos</option>
+
+                        <option value="Otro requerimiento">Otro requerimiento</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="detalle">Describe tu requerimiento *</label>
+                    <textarea id="detalle"
+                        placeholder="Cuéntanos qué equipo necesitas, qué servicio deseas implementar o qué problema necesitas resolver..."
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="presupuesto">Presupuesto aproximado (opcional)</label>
+                    <select id="presupuesto">
+                        <option value="No especificado">Prefiero no especificarlo</option>
+                        <option value="Menos de S/ 1,000">Menos de S/ 1,000</option>
+                        <option value="S/ 1,000 - S/ 5,000">S/ 1,000 - S/ 5,000</option>
+                        <option value="S/ 5,000 - S/ 10,000">S/ 5,000 - S/ 10,000</option>
+                        <option value="S/ 10,000 - S/ 25,000">S/ 10,000 - S/ 25,000</option>
+                        <option value="Más de S/ 25,000">Más de S/ 25,000</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">
+                    Enviar solicitud por WhatsApp
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">TECH COMPANY</div>
+        <p>Soluciones tecnológicas para empresas y personas.</p>
+        <p>Lima, Perú.</p>
+        <p>© 2026 TECH COMPANY. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a
+        href="#"
+        class="whatsapp-float"
+        id="whatsappFloat"
+        aria-label="Contactar por WhatsApp"
+        title="Contáctanos por WhatsApp"
+        style="display:none;"
+    >
+        ☎
+    </a>
+
+    <script>
+        // CONFIGURACIÓN DE WHATSAPP
+        // Reemplaza XXXXXXXXX por el número real de la empresa.
+        // Formato: 51 + número, sin espacios ni símbolos.
+        const numeroEmpresa = "519XXXXXXXX";
+
+        // BOTÓN FLOTANTE
+        const botonWhatsApp = document.getElementById("whatsappFloat");
+
+        if (!numeroEmpresa.includes("X")) {
+            botonWhatsApp.href = "https://wa.me/" + numeroEmpresa;
+            botonWhatsApp.style.display = "flex";
+            botonWhatsApp.target = "_blank";
+            botonWhatsApp.rel = "noopener noreferrer";
+        }
+
+        // ENVÍO DE SOLICITUD DE COTIZACIÓN
+                // ENVÍO DE SOLICITUD DE COTIZACIÓN
+        document.getElementById("quoteForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            if (numeroEmpresa.includes("X")) {
+                alert("Primero debes configurar el número real de WhatsApp de la empresa.");
+                return;
+            }
+
+            const tipoCliente = document.getElementById("tipoCliente").value;
+            const nombre = document.getElementById("nombre").value.trim();
+            const empresa = document.getElementById("empresa").value.trim();
+            const correo = document.getElementById("correo").value.trim();
+            const telefono = document.getElementById("telefono").value.trim();
+            const categoria = document.getElementById("categoria").value;
+            const detalle = document.getElementById("detalle").value.trim();
+            const presupuesto = document.getElementById("presupuesto").value;
+
+            const mensaje = `¡Hola! Quisiera solicitar una cotización.
+
+DATOS DEL CLIENTE
+Tipo: ${tipoCliente}
+Nombre: ${nombre}
+Empresa: ${empresa || "No especificada"}
+Correo: ${correo}
+Teléfono: ${telefono}
+
+REQUERIMIENTO
+Categoría: ${categoria}
+Descripción: ${detalle}
+Presupuesto aproximado: ${presupuesto}
+
+Enviado desde la página web de TECH COMPANY.`;
+
+            const enlace = "https://wa.me" + numeroEmpresa + "?text=" + encodeURIComponent(mensaje);
+            window.open(enlace, "_blank");
+        });
+    </script>
+
+</body>
+</html>

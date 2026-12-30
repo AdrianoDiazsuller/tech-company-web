@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con TECH COMPANY para consultas y soluciones tecnológicas en Lima.">
+    <title>Contacto | TECH COMPANY</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+            margin-bottom: 45px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 12px;
+            border: 1px solid #e2eaf2;
+            text-align: center;
+        }
+
+        .contact-icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .contact-card h3 {
+            color: #071629;
+            margin-bottom: 10px;
+        }
+
+        .contact-card p {
+            color: #64758a;
+            font-size: 14px;
+        }
+
+        .contact-card a {
+            color: #168fe0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: start;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .contact-info {
+            background: #071629;
+            color: white;
+            padding: 35px;
+            border-radius: 12px;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: #bdcddd;
+            margin-bottom: 18px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2eaf2;
+        }
+
+        .contact-form h2 {
+            margin-bottom: 22px;
+            color: #071629;
+        }
+
+        .contact-form button {
+            width: 100%;
+        }
+
+        @media (max-width: 700px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            TECH <span>COMPANY</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="productos.html">Productos</a>
+            <a href="proyectos.html">Proyectos</a>
+            <a href="cotizaciones.html">Cotizaciones</a>
+            <a href="contacto.html" class="active">Contacto</a>
+        </nav>
+
+        <a href="cotizaciones.html" class="btn header-btn">
+            Cotizar ahora
+        </a>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Estamos aquí para ayudarte</h1>
+            <p>
+                Comunícate con nosotros y encuentra
+                la solución tecnológica que necesitas.
+            </p>
+        </section>
+
+        <section class="section">
+
+            <div class="section-title">
+                <h2>Ponte en contacto</h2>
+                <p>
+                    Estamos disponibles para atender tus consultas
+                    y requerimientos tecnológicos.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+
+                <article class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>WhatsApp</h3>
+                    <p>Escríbenos para consultas y cotizaciones.</p>
+                    <br>
+                    <a href="cotizaciones.html">
+                        Solicitar atención
+                    </a>
+                </article>
+
+                <article class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Correo electrónico</h3>
+                    <p>Envíanos tus consultas comerciales.</p>
+                    <br>
+                    <a href="mailto:contacto@tuempresa.com">
+                        Enviar correo
+                    </a>
+                </article>
+
+                <article class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Ubicación</h3>
+                    <p>Lima, Perú.</p>
+                    <br>
+                    <span style="color:#168fe0;font-weight:bold;">
+                        Atención en Lima
+                    </span>
+                </article>
+
+                <article class="contact-card">
+                    <div class="contact-icon">🕒</div>
+                    <h3>Horario de atención</h3>
+                    <p>
+                        Lunes a viernes<br>
+                        9:00 a. m. - 6:00 p. m.
+                    </p>
+                    <p style="margin-top:8px;">
+                        Sábado: horario por confirmar.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="contact-layout">
+
+                <div class="contact-info">
+
+                    <h2>¿Cómo podemos ayudarte?</h2>
+
+                    <p>
+                        En TECH COMPANY buscamos ofrecer
+                        soluciones tecnológicas para empresas
+                        y clientes particulares.
+                    </p>
+
+                    <p>🖥️ Venta de equipos tecnológicos.</p>
+                    <p>☁️ Implementación de virtualización.</p>
+                    <p>🔧 Instalación y mantenimiento de servidores.</p>
+                    <p>🌐 Infraestructura tecnológica.</p>
+
+                    <br>
+
+                    <a href="cotizaciones.html" class="btn">
+                        Solicitar cotización
+                    </a>
+
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <h2>Envíanos un mensaje</h2>
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico *</label>
+                        <input type="email" id="correo" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="asunto">Asunto *</label>
+                        <input type="text" id="asunto" placeholder="Motivo de tu consulta" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Tu mensaje *</label>
+                        <textarea id="mensaje" placeholder="Escribe tu consulta..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Enviar mensaje por WhatsApp
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">TECH COMPANY</div>
+        <p>Soluciones tecnológicas para empresas y personas.</p>
+        <p>Lima, Perú.</p>
+        <p>© 2026 TECH COMPANY. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a
+        href="#"
+        class="whatsapp-float"
+        id="whatsappFloat"
+        aria-label="Contactar por WhatsApp"
+        title="Contáctanos por WhatsApp"
+        style="display:none;"
+    >
+        ☎
+    </a>
+
+    <script>
+        // Configurar cuando tengamos el número definitivo (ej. "51987654321").
+        const numeroEmpresa = "519XXXXXXXX";
+
+        // Formulario de contacto
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            if (numeroEmpresa.includes("X")) {
+                alert("El número de WhatsApp de la empresa todavía está pendiente de configurar.");
+                return;
+            }
+
+            const nombre = document.getElementById("nombre").value.trim();
+            const correo = document.getElementById("correo").value.trim();
+            const asunto = document.getElementById("asunto").value.trim();
+            const mensaje = document.getElementById("mensaje").value.trim();
+
+            const texto =
+`Hola, quisiera comunicarme con TECH COMPANY.
+
+Nombre: ${nombre}
+Correo: ${correo}
+Asunto: ${asunto}
+
+Mensaje:
+${mensaje}`;
+
+            const url = "https://wa.me/" + numeroEmpresa + "?text=" + encodeURIComponent(texto);
+            window.open(url, "_blank");
+        });
+
+        // Botón flotante de WhatsApp
+        const botonWhatsApp = document.getElementById("whatsappFloat");
+
+        if (!numeroEmpresa.includes("X")) {
+            botonWhatsApp.href = "https://wa.me/" + numeroEmpresa;
+            botonWhatsApp.style.display = "flex";
+            botonWhatsApp.target = "_blank";
+            botonWhatsApp.rel = "noopener noreferrer";
+        }
+    </script>
+
+</body>
+</html>

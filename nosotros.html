@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce a TECH COMPANY: especialistas en soluciones tecnológicas, infraestructura, servidores y virtualización en Lima, Perú.">
+    <title>Nosotros | TECH COMPANY</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            TECH <span>COMPANY</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html" class="active">Nosotros</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="productos.html">Productos</a>
+            <a href="proyectos.html">Proyectos</a>
+            <a href="cotizaciones.html">Cotizaciones</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <a href="cotizaciones.html" class="btn header-btn">
+            Cotizar ahora
+        </a>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Conócenos</h1>
+            <p>Innovación, tecnología y soluciones para tu futuro.</p>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <h2>¿Quiénes somos?</h2>
+                <p>Una empresa enfocada en soluciones tecnológicas.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Nuestra empresa</h3>
+                    <p>
+                        Somos una iniciativa empresarial orientada
+                        a brindar soluciones tecnológicas, implementación
+                        de infraestructura de virtualización, servidores
+                        y comercialización de equipos tecnológicos.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Nuestro compromiso</h3>
+                    <p>
+                        Buscamos ofrecer alternativas tecnológicas
+                        que respondan a las necesidades de empresas
+                        y clientes particulares.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" style="background:#eaf2fa;">
+            <div class="section-title">
+                <h2>Nuestra misión y visión</h2>
+                <p>El camino que queremos construir.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Misión</h3>
+                    <p>
+                        Brindar soluciones tecnológicas mediante
+                        servicios de infraestructura, virtualización,
+                        servidores y comercialización de equipos,
+                        buscando satisfacer las necesidades de
+                        nuestros clientes.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3>Visión</h3>
+                    <p>
+                        Consolidarnos como una empresa reconocida
+                        en el sector tecnológico por la calidad
+                        de nuestras soluciones, innovación y
+                        atención al cliente.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" style="text-align:center;">
+            <h2>¿Buscas soluciones tecnológicas?</h2>
+            <p style="margin:15px 0 25px;">
+                Estamos preparados para conocer tus necesidades.
+            </p>
+            <a href="cotizaciones.html" class="btn">
+                Solicitar cotización
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">TECH <span>COMPANY</span></div>
+        <p>Soluciones tecnológicas para empresas y personas.</p>
+        <p>Lima, Perú.</p>
+        <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="productos.html">Productos</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+        <p class="copyright">© 2026 TECH COMPANY. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a
+        href="#"
+        class="whatsapp-float"
+        id="whatsappFloat"
+        aria-label="Contactar por WhatsApp"
+        title="Contáctanos por WhatsApp"
+        style="display:none;"
+    >
+        ☎
+    </a>
+
+    <script>
+        const whatsappEmpresa = "519XXXXXXXX";
+        const botonWhatsApp = document.getElementById("whatsappFloat");
+
+        if (!whatsappEmpresa.includes("X")) {
+            botonWhatsApp.href = "https://wa.me/" + whatsappEmpresa;
+            botonWhatsApp.style.display = "flex";
+            botonWhatsApp.target = "_blank";
+            botonWhatsApp.rel = "noopener noreferrer";
+        }
+    </script>
+
+</body>
+</html>
